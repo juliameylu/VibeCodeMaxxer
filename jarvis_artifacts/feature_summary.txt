@@ -1,0 +1,5 @@
+task=reco_dummy
+feature=recommendations
+focus=Deterministic demo recommendations API + tests
+run_id=46174618276
+run_attempt=1
