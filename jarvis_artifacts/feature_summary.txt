@@ -1,0 +1,5 @@
+task=seed_mock_users
+feature=seeding
+focus=Deterministic mock user/event data generation
+run_id=47106781897
+run_attempt=1
